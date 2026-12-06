@@ -35,8 +35,8 @@ export default function NavLink({ href, children }) {
   return (
     <a
       href={href}
-      className="group relative inline-block cursor-pointer whitespace-nowrap text-[19px] font-semibold leading-none"
-      style={{ fontFamily: "var(--font-cursive)" }}
+      className="group relative inline-block cursor-pointer whitespace-nowrap text-[19px] leading-none"
+      // style={{ fontFamily: "var(--font-cursive)" }}
     >
       {/* Default state: white cursive */}
       <span className="relative italic text-white transition-opacity duration-500 ease-out group-hover:opacity-0">

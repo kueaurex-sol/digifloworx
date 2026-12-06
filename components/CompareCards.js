@@ -3,15 +3,15 @@
 import { X, CheckCircle2 } from "lucide-react";
 
 const traditionalPoints = [
-  "4+ distinct vendor invoices with zero shared accountability",
-  "Creative built for vanity awards, not conversion rate",
-  "Ad spend burned on broken landing page funnels",
+  "Four distinct supplier invoices with no shared ownership ",
+  "Creatives are designed for bling rather than conversion",
+  "Resources are being invested in marketing for a website which has an under-performing conversion process.",
 ];
 
 const digifloworxPoints = [
-  "Single unified growth partner holding holistic revenue accountability",
-  "High-velocity iteration loop between media buyers and designers",
-  "Proprietary conversion frameworks tested across $4.2M+ in revenue",
+  "One integrated performance management solution for end-to-end business ownership",
+  "Fast media and design co-development process",
+  "Exclusive conversion methodologies applied to $4.2M+ in sales",
 ];
 
 export function CompareCards() {
@@ -30,14 +30,14 @@ export function CompareCards() {
           </div>
 
           <h3 className="mb-4 text-2xl font-semibold text-white md:text-3xl">
-            Disconnected silos leaking margin
+            Disconnected channels leaking margin
           </h3>
 
           <p className="mb-8 text-sm leading-relaxed text-white/50 md:text-base">
-            Design agency builds a branding kit that can&apos;t convert. Media
-            buyers test creative disconnected from brand equity. Developers
-            ship an unoptimized CMS. Result: friction, finger-pointing, and
-            stalled metrics.
+            Brand assets are not conversion orientated. Media is also bought for
+            creatives which are not in line with brand. Furthermore a non-ideal
+            CMS is developed. Poor collaboration therefore occurs and there is
+            slow movement in relation to KPIs.
           </p>
 
           <ul className="space-y-3">
@@ -62,13 +62,13 @@ export function CompareCards() {
           </div>
 
           <h3 className="mb-4 text-2xl font-semibold text-white md:text-3xl">
-            One cohesive loop: Design · Code · Scale
+            One cohesive loop: Design | Code | Scale
           </h3>
 
           <p className="mb-8 text-sm leading-relaxed text-white/60 md:text-base">
-            Every font size, motion graphic, code commit, and ad headline is
-            synchronized to the same north-star acquisition goal. Insights
-            from ad spend feed landing page tweaks within hours.
+            All typography, animation and coding as well as advertising
+            messaging aligns around a common objective. Data about advertising
+            is instantly used to inform changes to a landing page.
           </p>
 
           <ul className="space-y-3">
