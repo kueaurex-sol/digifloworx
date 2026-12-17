@@ -20,13 +20,17 @@ function Hero() {
       </div>
       <div>
         <h1 className=" font-black lg:text-5xl md:text-3xl text-xl lg:px-20 md:px-20 px-4 lg:mb-4 md:mb-4 mb-2">
-          We Don't Just Build <GradientCursiveText>Brands.</GradientCursiveText>{" "}
-          We Build <GradientCursiveText>Growth</GradientCursiveText> Systems.
+          <GradientCursiveText>Shot </GradientCursiveText>{" "} to
+          <GradientCursiveText>Stop</GradientCursiveText> the Scroll. Built to
+          Close the <GradientCursiveText>Sale.</GradientCursiveText>
+          {/* We Don't Just Build <GradientCursiveText>Brands.</GradientCursiveText>{" "}
+          We Build <GradientCursiveText>Growth</GradientCursiveText> Systems. */}
         </h1>
         <p className="lg:text-sm md:text-sm text-xs lg:font-semibold md:font-semibold font-light">
-          DIGIFLOWORX is the full-stack growth partner for founders who refuse
-          to settle — strategy, creative, and technology, engineered into one
-          system that compounds.
+          Most companies hire one team to shoot, another to design, and a third
+          to market and lose momentum at every step. Digifloworx unites visual
+          production, web engineering, and performance marketing into one
+          continuous system. 
         </p>
         <div className="lg:flex md:flex hidden gap-4 justify-center mt-4">
           <Link href={"/#contact-us"}>

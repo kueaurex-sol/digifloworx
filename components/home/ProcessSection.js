@@ -50,7 +50,7 @@ export default function ProcessSection(props) {
         [data-process-feature]{border-top:1px solid rgba(255,255,255,.22);padding-top:1.1rem;}
         [data-process-feature] h3{margin:0;color:inherit;font-size:1.125rem;font-weight:500;line-height:1.2;letter-spacing:0;}
         [data-process-feature] p{margin:.55rem 0 0;color:rgba(255,255,255,.85);font-size:.9375rem;line-height:1.55;}
-        [data-process-no]{display:inline-block;margin-right:.7rem;color:#FF0020;font:600 .75rem ui-monospace,monospace;letter-spacing:.08em;transform:translateY(-.1em);}
+        [data-process-no]{display:inline-block;margin-right:.4rem;color:#FF0020;font:600 .96rem ui-monospace,monospace;letter-spacing:.08em;transform:translateY(-.1em);}
         @container(min-width:640px){[data-process-features]{grid-template-columns:repeat(2,minmax(0,1fr));gap:2.5rem;}}
         @container(min-width:1024px){[data-process-features]{grid-template-columns:repeat(4,minmax(0,1fr));gap:2.5rem;}}
       `}</style>
