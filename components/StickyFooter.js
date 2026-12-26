@@ -159,10 +159,12 @@ const footerLinkGroups = [
   {
     label: "Company",
     links: [
-      { title: "About", href: "#" },
-      { title: "Careers", href: "#" },
-      { title: "Blog", href: "#" },
-      { title: "Contact", href: "#" },
+       { title: "About", href: "#about" },
+      { title: "Services", href: "#services" },
+      { title: "Process", href: "#process" },
+      { title: "Testimonials", href: "#testimonials" },
+      { title: "Faq", href: "#faq" },
+      // { title: "Contact Us", href: "#contact-us" },
     ],
   },
   {

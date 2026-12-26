@@ -2,9 +2,9 @@ export default function GradientCursiveText({ children }) {
   return (
     <span className="group relative inline-block cursor-pointer">
       <span
-        className="italic bg-gradient-to-r from-[#FF2828] via-[#D83030] to-[#8E2A26] bg-clip-text text-transparent animate-gradient-text"
+        className="italic bg-gradient-to-r from-[#FF2828] via-[#D83030] to-[#8E2A26] bg-clip-text text-transparent animate-gradient-text pr-[0.12em]"
         style={{
-          fontFamily: "var(--font-cursive)",
+          // fontFamily: "var(--font-cursive)",
           WebkitTextFillColor: "transparent",
         }}
       >
